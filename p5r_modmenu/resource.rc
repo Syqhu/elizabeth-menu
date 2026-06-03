@@ -1,0 +1,7 @@
+// resource.rc - embeds the menu icon GIF into the DLL as RCDATA.
+// Place your animated GIF as "menu_icon.gif" next to this .rc file.
+// The id (101) is referenced from code as IDR_MENU_GIF.
+
+#define IDR_MENU_GIF 101
+
+IDR_MENU_GIF RCDATA "menu_icon.gif"
